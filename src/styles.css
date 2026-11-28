@@ -240,6 +240,24 @@ body {
   box-shadow: var(--shadow-product);
 }
 
+.img-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--brand-wash), var(--brand-cream));
+  color: var(--brand-green);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.img-fallback svg {
+  width: 32px;
+  height: 32px;
+  opacity: 0.5;
+}
+
 .hero-promise {
   max-width: 700px;
   margin: 20px auto 0;

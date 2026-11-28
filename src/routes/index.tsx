@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { SafeImage } from "@/components/safe-image";
 import { GENERAL_CTA_TARGET, PRICE_SECTION_ID, PURCHASE_OPTIONS } from "@/lib/air-fryer-offers";
 import heroImage from "@/assets/hero-airfryer.webp.asset.json";
 import recipe01 from "@/assets/receta-01.webp.asset.json";
@@ -261,10 +262,11 @@ function Index() {
           Recetas prácticas para aprovechar tu freidora de aire todos los días, sin caer en la
           rutina.
         </p>
-        <img
+        <SafeImage
           className="hero-image"
           src={heroImage.url}
           alt="Chef Luana presenta el recetario de más de 200 recetas para freidora de aire"
+          fallbackLabel="Recetario para freidora de aire"
         />
         <p className="hero-promise">
           Recetas dulces y saladas para variar tus comidas sin complicarte y disfrutar más de tu
@@ -303,7 +305,7 @@ function Index() {
           </p>
           <div className="recipe-grid">
             {recipeImages.map((recipe, index) => (
-              <img
+              <SafeImage
                 className="recipe-image"
                 src={recipe.url}
                 alt={`Receta ${index + 1} para freidora de aire`}
@@ -324,7 +326,7 @@ function Index() {
           <p className="section-copy">
             Recetas organizadas en categorías completas para encontrar tu próxima favorita.
           </p>
-          <img
+          <SafeImage
             className="showcase-image"
             src={recipeShowcase.url}
             alt="Mosaico con más recetas para freidora de aire"
@@ -373,7 +375,7 @@ function Index() {
           <div className="bonus-grid">
             {bonuses.map((bonus, index) => (
               <article className="bonus-item" key={bonus.title}>
-                <img
+                <SafeImage
                   className="bonus-cover"
                   src={bonus.image.url}
                   alt={bonus.title}
@@ -485,7 +487,7 @@ function Index() {
                   </span>
                 </div>
                 <p className="review-copy">{review.text}</p>
-                <img
+                <SafeImage
                   className="review-photo"
                   src={review.image.url}
                   alt={`Receta preparada por ${review.name}`}
